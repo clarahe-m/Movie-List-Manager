@@ -26,6 +26,10 @@ This is a learning/solo project; no runtime guarantees.
 - No external deps for core; stdlib only
 - Tests use `unittest`
 
+Run locally:
+- `python -m mlm.cli -h`
+- or `scripts/mlm -h`
+
 Directory layout:
 - `mlm/` core code
 - `scripts/` helper scripts
